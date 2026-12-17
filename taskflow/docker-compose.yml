@@ -1,0 +1,9 @@
+# Optional: run with `docker compose up -d`
+# Replace YOUR_DOCKERHUB_USERNAME with your Docker Hub username
+services:
+  taskflow:
+    image: YOUR_DOCKERHUB_USERNAME/taskflow:1.0.0
+    build: .
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
